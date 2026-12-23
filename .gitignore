@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+._*
+
+# CAD temporary / backup files
+*.bak
+*.tmp
+~$*
+*.lck
+*.FCStd1
+*.swp
